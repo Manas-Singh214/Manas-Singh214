@@ -1,5 +1,4 @@
 """Generate the README's SVG cards; set STATIC=1 for motion-free screenshots."""
-
 import base64
 import json
 import os
